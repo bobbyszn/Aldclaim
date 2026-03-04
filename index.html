@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aldi Product Reviewer | Join the Fan Club</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        
+        .aldi-navy { background-color: #002c77; }
+        .aldi-blue { background-color: #004f9f; }
+        .aldi-orange { background-color: #ff8200; }
+        .text-aldi-navy { color: #002c77; }
+
+        .cta-pulse {
+            animation: shadow-pulse 2s infinite;
+        }
+
+        @keyframes shadow-pulse {
+            0% { box-shadow: 0 0 0 0 rgba(255, 130, 0, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(255, 130, 0, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(255, 130, 0, 0); }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <nav class="p-4 bg-white shadow-sm border-b-4 border-aldi-orange flex justify-center">
+        <div class="flex flex-col items-center">
+            <div class="aldi-navy text-white px-5 py-1 font-black text-2xl tracking-tighter border-2 border-white outline outline-2 outline-blue-900">
+                ALDI
+            </div>
+            <span class="text-[10px] font-bold uppercase tracking-[0.2em] mt-1 text-aldi-navy italic">Product Review Panel</span>
+        </div>
+    </nav>
+
+    <header class="max-w-4xl mx-auto px-6 py-16 text-center">
+        <div class="mb-6 inline-flex items-center rounded-full bg-blue-50 px-3 py-1 text-sm font-semibold text-blue-700 ring-1 ring-inset ring-blue-700/20">
+            📍 Open to All Regional Districts
+        </div>
+        
+        <h1 class="text-5xl md:text-7xl font-black mb-6 tracking-tight text-aldi-navy leading-tight">
+            Try Our <span class="text-blue-600">Specialbuys</span> <br> Before They Sell Out.
+        </h1>
+        
+        <p class="text-lg md:text-xl text-slate-600 mb-10 max-w-2xl mx-auto leading-relaxed">
+            From award-winning kitchen gadgets to premium groceries. We send the products, you give the honest feedback. Join the 2026 Aldi Reviewer Team today.
+        </p>
+        
+        <div class="flex flex-col items-center">
+            <a href="https://trkio.org/aff_c?offer_id=1403&aff_id=2780" 
+               class="cta-pulse inline-block aldi-orange text-white px-12 py-5 rounded-md font-black text-xl hover:bg-orange-600 transition-all shadow-lg border-b-4 border-orange-700 active:border-0">
+                APPLY TO REVIEW
+            </a>
+            <p class="mt-4 text-xs font-bold text-gray-400 uppercase tracking-widest">Registering is 100% Free</p>
+        </div>
+    </header>
+
+    <section class="bg-white py-16 border-y border-slate-200">
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-12 text-center">
+            <div>
+                <div class="text-4xl mb-4 text-aldi-navy font-bold">01</div>
+                <h3 class="font-bold text-xl mb-2">Join the Panel</h3>
+                <p class="text-slate-500 text-sm">Create your reviewer account and select your favorite Aldi categories.</p>
+            </div>
+            <div>
+                <div class="text-4xl mb-4 text-aldi-navy font-bold">02</div>
+                <h3 class="font-bold text-xl mb-2">Test Products</h3>
+                <p class="text-slate-500 text-sm">Receive monthly "Specialbuy" boxes containing items tailored to your profile.</p>
+            </div>
+            <div>
+                <div class="text-4xl mb-4 text-aldi-navy font-bold">03</div>
+                <h3 class="font-bold text-xl mb-2">Keep Everything</h3>
+                <p class="text-slate-500 text-sm">Simply share your photos and feedback online. The products are yours to keep!</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 bg-slate-50 text-center px-6">
+        <p class="text-slate-400 text-[11px] font-bold uppercase tracking-widest mb-6">Good Different.</p>
+        <div class="max-w-2xl mx-auto text-slate-400 text-[10px] leading-relaxed">
+            <p class="mb-2">© 2026 Consumer Review Hub. This website is for demonstration and promotional purposes only. It is not affiliated with, authorized, or endorsed by ALDI Stores or its parent companies. All logos and trademarks are the property of their respective owners.</p>
+            <p>Participation is subject to eligibility and selection by the program administrator.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
